@@ -9,6 +9,7 @@
     "dev:server": "node server/index.js",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
+    "art": "node scripts/art/render.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
